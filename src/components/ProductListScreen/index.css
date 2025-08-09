@@ -1,0 +1,140 @@
+.product-list-screen-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+.product-list-screen-content-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  height: 100vh;
+  width: 430px;
+  overflow: scroll;
+  scrollbar-width: none;
+  box-sizing: border-box;
+  background-color: #ffede8;
+}
+
+.header-container {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  width: 430px;
+  height: 170px;
+  opacity: 1;
+  border-bottom: 1px solid #333333;
+  box-sizing: border-box;
+}
+
+.status-bar {
+  width: 430px;
+  height: 47px;
+}
+
+.heading-shopping-icons-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.viorra-heading {
+  width: 75px;
+  height: 21px;
+  top: 61px;
+  left: 24px;
+  opacity: 1;
+  font-family: "Italiana";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 30px;
+  line-height: 21px;
+  letter-spacing: -0.32px;
+  text-align: center;
+  color: #b84953;
+}
+
+.best-products-filter-container {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 430px;
+  margin-top: 20px;
+}
+
+.products-heding-count-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.gest-products-text {
+  width: 158px;
+  height: 21px;
+  opacity: 1;
+  font-family: "Inter";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 24px;
+  line-height: 21px;
+  letter-spacing: -0.32px;
+  text-align: center;
+  color: #000000;
+  margin: 0px;
+}
+
+.products-count-text {
+  font-family: "Inter";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 21px;
+  letter-spacing: -0.32px;
+  text-align: center;
+  color: #636363;
+  margin-top: 10px;
+  margin-left: 0px;
+  margin-right: 0px;
+  margin-bottom: 0px;
+}
+
+.apply-filter {
+  width: 129px;
+  height: 34px;
+  opacity: 1;
+  border-radius: 8px;
+  background-color: #ffffff;
+  border: none;
+  margin-right: 10px;
+}
+
+.option-item {
+  width: 68px;
+  height: 21px;
+  opacity: 1;
+  font-family: "Inter";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 12px;
+  line-height: 21px;
+  letter-spacing: 2%;
+  text-align: center;
+  color: #424242;
+}
+
+.products-list-container {
+  width: 430px;
+  list-style-type: none;
+  flex-wrap: wrap;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  margin-top: 20px;
+  padding: 0px;
+}

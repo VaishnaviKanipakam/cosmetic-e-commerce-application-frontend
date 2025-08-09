@@ -1,0 +1,108 @@
+.register-page-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 10px;
+}
+
+.register-page-content-container {
+  height: 100vh;
+  width: 430px;
+  background-color: #ffede8;
+  overflow: scroll;
+  scrollbar-width: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+}
+
+.join-glow-containerr {
+  width: 430px;
+  height: 184px;
+  opacity: 1;
+  border-bottom-right-radius: 42px;
+  border-bottom-left-radius: 42px;
+  background-color: #f1b0b0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.status-bar {
+  width: 430px;
+  height: 47px;
+}
+
+.join-the-glow-heading {
+  width: 285px;
+  height: 50px;
+  top: 87px;
+  left: 73px;
+  opacity: 1;
+  font-family: "Playfair Display";
+  font-weight: 800;
+  font-style: "ExtraBold";
+  font-size: 34px;
+  line-height: 100%;
+  letter-spacing: 2%;
+  text-align: center;
+  color: #b84953;
+}
+
+.input-form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 375px;
+  height: 370px;
+  margin-top: 60px;
+  left: 27px;
+  opacity: 1;
+  border-radius: 12px;
+  border-width: 0.5px;
+}
+
+.already-a-member-text {
+  width: 224px;
+  height: 34px;
+  top: 834px;
+  left: 104px;
+  opacity: 1;
+  font-family: "Inter";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 16px;
+  line-height: 34px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #6c6c6c;
+  align-self: center;
+  margin-top: 150px;
+}
+
+.link-text {
+  text-decoration: none;
+}
+
+.login-now-text {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 16px;
+  line-height: 34px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #b84953;
+}

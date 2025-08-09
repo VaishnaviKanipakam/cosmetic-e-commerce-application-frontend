@@ -1,0 +1,239 @@
+.profile-screen-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+.profile-screen-content-container {
+  width: 430px;
+  height: 100vh;
+  overflow: scroll;
+  scrollbar-width: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: #ffede8;
+  box-sizing: border-box;
+}
+
+.status-bar {
+  width: 430px;
+  height: 47px;
+}
+
+.profile-text-menu-icon-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 400px;
+  margin-top: 30px;
+}
+
+.profile-heading-text {
+  width: 88px;
+  height: 21px;
+  opacity: 1;
+  font-family: "Inter";
+  font-weight: 600;
+  font-style: "Semi Bold";
+  font-size: 28px;
+  line-height: 21px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #070707;
+}
+
+.profile-image-name-email-icon-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 385px;
+  height: 86px;
+  border-radius: 16px;
+  background-color: #ffffff;
+  margin-top: 20px;
+  box-sizing: border-box;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.profile-image-name-email-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  opacity: 1;
+}
+
+.profile-img {
+  width: 60px;
+  height: 60px;
+  opacity: 1;
+  background-color: #d9d9d9;
+  border-radius: 50%;
+}
+
+.profile-name-email-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-name-text {
+  width: 52px;
+  height: 21px;
+  opacity: 1;
+  font-family: "Inter";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 20px;
+  line-height: 21px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #070707;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  margin-left: 10px;
+  margin-right: 0px;
+}
+
+.profile-mail-text {
+  width: 98px;
+  height: 21px;
+  opacity: 1;
+  font-family: "Inter";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 12px;
+  line-height: 21px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #070707;
+  margin-top: 5px;
+  margin-bottom: 0px;
+  margin-left: 10px;
+  margin-right: 0px;
+}
+
+.edit-icon {
+  width: 24px;
+  height: 24px;
+  opacity: 1;
+  margin-right: 10px;
+}
+
+.address-container {
+  width: 385px;
+  height: 256px;
+  opacity: 1;
+  border-radius: 16px;
+  background-color: #ffffff;
+  margin-top: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 20px;
+  padding-bottom: 20px;
+  padding-right: 20px;
+  padding-top: 20px;
+}
+
+.icon-address-description-container {
+  width: 370px;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.location-icon-title-description-contianer {
+  display: flex;
+  align-items: center;
+}
+
+.address-text-description-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.address-text {
+  width: 63;
+  height: 21;
+  opacity: 1;
+  font-family: "Inter";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 16px;
+  line-height: 21px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #070707;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  margin-left: 10px;
+  margin-right: 0px;
+}
+
+.address-description {
+  margin-top: 0px;
+  margin-bottom: 0px;
+  margin-left: 10px;
+  margin-right: 0px;
+  width: 166;
+  height: 21;
+  opacity: 1;
+  font-family: "Inter";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 12px;
+  line-height: 21px;
+  letter-spacing: 2%;
+  text-align: center;
+  color: #7d7d7d;
+}
+
+.about-container {
+  width: 385px;
+  height: 256px;
+  opacity: 1;
+  border-radius: 16px;
+  background-color: #ffffff;
+  margin-top: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 20px;
+  padding-bottom: 20px;
+  padding-right: 20px;
+  padding-top: 20px;
+  margin-bottom: 30px;
+}
+
+.contact-image {
+  width: 24px;
+  height: 24px;
+  opacity: 1;
+}
+
+.logout-text {
+  color: #ff3b30;
+  width: 61px;
+  height: 21px;
+  font-family: "Inter";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 16px;
+  line-height: 21px;
+  letter-spacing: 0%;
+  text-align: center;
+}

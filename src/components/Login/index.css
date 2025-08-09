@@ -1,0 +1,161 @@
+.login-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 10px;
+}
+
+.login-content-container {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  height: 100vh;
+  overflow-y: scroll;
+  scrollbar-width: none;
+  background-color: #ffede8;
+}
+
+.hello-again-container {
+  width: 430px;
+  height: 247px;
+  border-bottom-right-radius: 42px;
+  border-bottom-left-radius: 42px;
+  background-color: #f1b0b0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.status-bar {
+  width: 430px;
+  height: 47px;
+}
+
+.hello-again-heading {
+  width: 285;
+  height: 50;
+  opacity: 1;
+  font-family: "Playfair Display";
+  font-weight: 800;
+  font-style: "ExtraBold";
+  font-size: 34px;
+  line-height: 100%;
+  letter-spacing: 2%;
+  text-align: center;
+  color: #b84953;
+  margin-bottom: 0px;
+}
+
+.welcome-back-text {
+  width: 298px;
+  height: 66px;
+  font-family: "Inter";
+  font-weight: 500;
+  font-style: "Medium";
+  font-size: 26px;
+  line-height: 32px;
+  letter-spacing: 2%;
+  text-align: center;
+  color: #ad7373;
+  margin-top: 10px;
+}
+
+.input-field-container {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 430px;
+  margin-top: 50px;
+}
+
+.forgot-password-text {
+  width: 127px;
+  height: 34px;
+  top: 472px;
+  left: 274px;
+  opacity: 1;
+  font-family: "Inter";
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  color: #cc3d3d;
+  line-height: 34px;
+  letter-spacing: 0%;
+  align-self: flex-end;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 0%;
+  text-decoration-skip-ink: auto;
+  margin: 0px;
+}
+
+.continue-with {
+  width: 334px;
+  height: 34px;
+  align-self: center;
+  margin-top: 30px;
+}
+
+.sociamedia-images-contianer {
+  width: 267px;
+  height: 62px;
+  opacity: 1;
+  border-radius: 12px;
+  align-self: center;
+  box-sizing: border-box;
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-media-img {
+  width: 61.28571701049805px;
+  height: 62.000003814697266px;
+  top: 699px;
+  left: 81px;
+  opacity: 1;
+  border-radius: 12px;
+  gap: 10px;
+  padding: 16px;
+}
+
+.not-a-member-text {
+  width: 224px;
+  height: 34px;
+  top: 834px;
+  left: 104px;
+  opacity: 1;
+  font-family: "Inter";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 16px;
+  line-height: 34px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #6c6c6c;
+  align-self: center;
+  margin-top: 60px;
+}
+
+.link-text {
+  text-decoration: none;
+}
+
+.register-now-text {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 16px;
+  line-height: 34px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #b84953;
+}

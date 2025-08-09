@@ -1,0 +1,365 @@
+.productDetails-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+.productDetails-content-container {
+  width: 430px;
+  height: 100vh;
+  overflow: scroll;
+  scrollbar-width: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: #ffede8;
+  box-sizing: border-box;
+  margin: 0px;
+}
+
+.status-bar {
+  width: 430px;
+  height: 47px;
+}
+
+.product-image {
+  width: 388px;
+  height: 427px;
+  opacity: 1;
+  border-radius: 16px;
+}
+
+.view-similar-button-share-icon-container {
+  width: 388px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.product-title-text {
+  width: 327px;
+  height: 21px;
+  opacity: 1;
+  font-family: "Inter";
+  font-weight: 600;
+  font-style: "Semi Bold";
+  font-size: 20px;
+  line-height: 21px;
+  letter-spacing: 2%;
+  color: #070707;
+  align-self: flex-start;
+  margin-bottom: 0px;
+  margin-left: 20px;
+}
+
+.product-description {
+  width: 394px;
+  height: 84px;
+  opacity: 1;
+  font-family: Inter;
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 2%;
+  color: #333333;
+  margin-top: 10px;
+}
+
+.rating-icon-text-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  width: 327px;
+  align-self: flex-start;
+  margin-top: 0px;
+}
+
+.rating-text {
+  width: 67px;
+  height: 21px;
+  opacity: 1;
+  font-family: "Inter";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 18px;
+  line-height: 21px;
+  letter-spacing: 2%;
+  color: #070707;
+}
+
+.line-6 {
+  width: 380.0118408203125px;
+  height: 0px;
+  opacity: 1;
+  border-width: 0.4px;
+  color: #333333;
+}
+
+.brand {
+  font-family: "Inter";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 16px;
+  line-height: 21px;
+  letter-spacing: 2%;
+  color: #333333;
+  align-self: flex-start;
+  margin-top: 0px;
+  margin-left: 20px;
+}
+
+.brand-span {
+  font-weight: 500;
+}
+
+.price-add-tag-button-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 382px;
+  height: 58px;
+  opacity: 1;
+  border-radius: 16px;
+  box-sizing: border-box;
+  margin-top: 30px;
+}
+
+.price-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.product-price-text {
+  width: 92px;
+  height: 21px;
+  opacity: 1;
+  margin: 0px;
+  font-family: "Inter";
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 32px;
+  line-height: 21px;
+  letter-spacing: -0.32px;
+  text-align: center;
+  color: #070707;
+}
+
+.discount-percentage {
+  width: 77px;
+  height: 21px;
+  opacity: 1;
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  line-height: 21px;
+  letter-spacing: -0.32px;
+  text-align: center;
+  text-decoration: line-through;
+  color: #767676;
+  margin-bottom: 0px;
+  margin-top: 10px;
+}
+
+.highlights {
+  width: 118px;
+  height: 21px;
+  opacity: 1;
+  font-family: "Inter";
+  font-weight: 600;
+  font-style: "Semi Bold";
+  font-size: 20px;
+  line-height: 21px;
+  letter-spacing: 2%;
+  color: #070707;
+  align-self: flex-start;
+  margin-top: 50px;
+  margin-left: 30px;
+}
+
+.highlights-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 380px;
+  height: 600px;
+  margin-top: 30px;
+}
+
+.left-side-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-self: flex-start;
+  width: 180px;
+}
+
+.right-side-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-self: flex-start;
+  width: 170px;
+  margin-left: 20px;
+}
+
+.highlight-title {
+  width: 61px;
+  height: 21px;
+  opacity: 1;
+  font-family: "Inter";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 21px;
+  letter-spacing: 2%;
+  color: #333333;
+  margin: 0px;
+}
+
+.highlight-text {
+  height: 21px;
+  opacity: 1;
+  font-family: "Inter";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 16px;
+  line-height: 21px;
+  letter-spacing: 2%;
+  color: #333333;
+  margin-top: 3px;
+  margin-bottom: 15px;
+}
+
+.line-7 {
+  height: 100%;
+  top: 954px;
+  left: 214px;
+  opacity: 1;
+  border-width: 0.4px;
+}
+
+.ratings-reviews-text {
+  width: 189;
+  height: 21;
+  top: 1130px;
+  left: 33px;
+  opacity: 1;
+  font-family: "Inter";
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 20px;
+  line-height: 21px;
+  letter-spacing: 2%;
+  color: #070707;
+  align-self: flex-start;
+  margin-left: 20px;
+}
+
+.ratings-reviews-ul-container {
+  align-self: flex-start;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 20px;
+}
+
+.ratings-reviews-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  width: 374px;
+  height: 115px;
+  opacity: 1;
+  border-radius: 12px;
+  border: 0.5px solid #989696;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  margin-bottom: 20px;
+  align-self: flex-start;
+}
+
+.profile-photo-name-email-comment-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  width: 199px;
+  height: 79px;
+  opacity: 1;
+}
+
+.profile-image-name-email-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  box-sizing: border-box;
+}
+
+.reviewer-img {
+  width: 32px;
+  height: 32px;
+  opacity: 1;
+  border-radius: 50%;
+}
+
+.reviewer-name-email-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  box-sizing: border-box;
+}
+
+.reviewer-name {
+  width: 122px;
+  height: 21px;
+  opacity: 1;
+  font-family: "Inter";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 2%;
+  color: #333333;
+  margin: 0px;
+}
+
+.reviewer-mail {
+  width: 133px;
+  height: 20px;
+  opacity: 1;
+  font-family: "Inter";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 10px;
+  line-height: 21px;
+  letter-spacing: 2%;
+  color: #333333;
+  margin: 0px;
+}
+
+.reviewer-comment {
+  width: 199px;
+  height: 21px;
+  opacity: 1;
+  font-family: "Inter";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 16px;
+  line-height: 21px;
+  letter-spacing: 2%;
+  color: #333333;
+  margin-left: 30px;
+}
